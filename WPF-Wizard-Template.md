@@ -7,4 +7,9 @@ The majority of my scripts have multiple steps and providing a gui gives adminis
 * Validated Navigation Controls
 * Images contained in script
 
+## Interface
 [[https://github.com/P3nf0ld/PensPowerShell/blob/master/WPFWizardTemplate1.png|alt=ScreenShot1]]
+
+## Step 1 Validated
+[[https://github.com/P3nf0ld/PensPowerShell/blob/master/WPFWizardTemplate3.png|alt=ScreenShot3]]
+
